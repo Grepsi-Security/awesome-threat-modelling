@@ -261,6 +261,8 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 
 - [Owasp-threat-dragon-gitlab](https://github.com/appsecco/owasp-threat-dragon-gitlab) - This project is a fork of the original OWASP Threat Dragon web application by Mike Goodwin with Gitlab integration instead of GitHub. You can use it with the Gitlab.com or your own instance of Gitlab.
 
+- [Grepsi Threat Modelling](https://grepsi-sec.com/threat-model/) - Browser-based OWASP-aligned threat modelling tool supporting STRIDE and LINDDUN with an 8-step guided workflow, interactive data flow diagrams, 5×5 risk matrix, and in-browser PDF export. No account required and no data leaves your browser.
+
 - [Raindance](https://github.com/devsecops/raindance) - Project intended to make Attack Maps part of software development by reducing the time it takes to complete them.
 
 - [Threatspec](https://threatspec.org/) - Threatspec is an open source project that aims to close the gap between development and security by bringing the threat modelling process further into the development process.
